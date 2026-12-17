@@ -1,0 +1,7 @@
+{
+  "name":"ai-smart-football-predictor",
+  "version":"0.3.0",
+  "private":true,
+  "scripts":{"start":"node server.js","dev":"node server.js"},
+  "dependencies":{"dotenv":"^16.4.5","express":"^4.21.2"}
+}
